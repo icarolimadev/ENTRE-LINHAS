@@ -1,0 +1,213 @@
+/* Composição de telas largas. As regras móveis continuam sendo a base. */
+@media (min-width: 64rem) {
+    .cabecalho-logo {
+        width: min(100%, 76rem);
+        padding: 1.5rem 2.5rem 1rem;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .rodape {
+        padding-top: 1rem;
+    }
+
+    .rodape__ondas {
+        max-height: 8rem;
+    }
+
+    .boas-vindas__conteudo,
+    .identificação__conteudo,
+    .inicio__conteudo,
+    .como-funciona__conteudo,
+    .creditos__conteudo,
+    .historia__conteudo,
+    .reflexao__conteudo,
+    .conclusao__conteudo {
+        width: min(100%, 76rem);
+        padding-inline: 2.5rem;
+    }
+
+    .boas-vindas {
+        min-height: 100vh;
+        min-height: 100dvh;
+        height: auto;
+    }
+
+    .boas-vindas__conteudo {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(18rem, .9fr);
+        grid-template-rows: auto auto auto 1fr;
+        align-content: center;
+        justify-items: start;
+        gap: .25rem 3rem;
+        overflow: visible;
+        text-align: left;
+        padding-block: 2rem;
+    }
+
+    .boas-vindas__conteudo > * {
+        flex-shrink: initial;
+    }
+
+    .boas-vindas__titulo {
+        grid-column: 1;
+        grid-row: 1;
+        max-width: 18ch;
+        margin: 0 0 1rem;
+        font-size: clamp(2rem, 3.4vw, 3rem);
+    }
+
+    .boas-vindas__ilustracao {
+        grid-column: 2;
+        grid-row: 1 / 5;
+        align-self: center;
+        justify-self: center;
+        width: min(100%, 28rem);
+        max-height: 65vh;
+    }
+
+    .boas-vindas__nome,
+    .boas-vindas__mensagem,
+    .boas-vindas__conteudo > .botao {
+        grid-column: 1;
+    }
+
+    .boas-vindas__nome { margin: 0 0 .5rem; font-size: 2rem; }
+    .boas-vindas__mensagem { margin-bottom: 1.5rem; font-size: 1rem; }
+    .boas-vindas__conteudo > .botao { width: min(100%, 22rem); margin: 0; }
+
+    .identificação,
+    .inicio,
+    .como-funciona,
+    .creditos,
+    .historia,
+    .reflexao,
+    .conclusao {
+        min-height: 100vh;
+        min-height: 100dvh;
+        height: auto;
+    }
+
+    .identificação > section.identificação__conteudo,
+    .inicio > section.inicio__conteudo,
+    .como-funciona > section.como-funciona__conteudo,
+    .creditos > section.creditos__conteudo,
+    .historia > section.historia__conteudo,
+    .reflexao > section.reflexao__conteudo,
+    .conclusao > section.conclusao__conteudo {
+        flex: 1 0 auto;
+        align-content: center;
+        overflow: visible;
+        padding-block: 2rem;
+    }
+
+    .identificação > section.identificação__conteudo,
+    .inicio > section.inicio__conteudo,
+    .conclusao > section.conclusao__conteudo {
+        max-width: 60rem;
+    }
+
+    .identificação__titulo,
+    .inicio__titulo,
+    .como-funciona__titulo,
+    .creditos__titulo,
+    .historia__titulo,
+    .reflexao__titulo,
+    .conclusao__titulo {
+        font-size: clamp(2rem, 3.1vw, 3rem);
+    }
+
+    .identificação__campo { max-width: 42rem; }
+    .identificação__formulario > button { width: min(100%, 24rem); }
+
+    .inicio > section.inicio__conteudo {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(18rem, .8fr);
+        align-content: center;
+        align-items: start;
+        gap: 0 3rem;
+    }
+
+    .inicio__titulo,
+    .inicio__mensagem,
+    .inicio__conteudo > .privacidade { grid-column: 1 / -1; }
+    .inicio__titulo { margin-top: 0; }
+    .inicio__card { grid-column: 1; align-self: stretch; padding: 2rem; }
+    .inicio__acoes { grid-column: 2; grid-row: 3; margin-top: 0; gap: .875rem; }
+    .inicio__conteudo > .privacidade { margin-top: 1.5rem; }
+
+    .como-funciona > section.como-funciona__conteudo { max-width: 76rem; }
+    .como-funciona__titulo { margin-top: 0; }
+    .como-funciona__passos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+    .como-funciona__passo { min-height: 12rem; padding: 1.75rem; }
+    .como-funciona__conteudo > button { width: min(100%, 24rem); }
+
+    .creditos > section.creditos__conteudo { max-width: 76rem; }
+    .creditos__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+    .creditos__card { min-height: 10rem; padding: 1.75rem; }
+    .creditos__conteudo > button { width: min(100%, 24rem); }
+
+    .historia > section.historia__conteudo {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(20rem, .85fr);
+        align-content: center;
+        align-items: center;
+        gap: 0 3rem;
+    }
+
+    .historia__progresso,
+    .historia__titulo,
+    .historia__orientacao { grid-column: 1 / -1; }
+    .historia__progresso { margin-bottom: .5rem; }
+    .historia__titulo { max-width: 24ch; margin-top: 0; }
+    .historia__card { grid-column: 1; padding: 2rem; }
+    .historia__opcoes { grid-column: 2; grid-row: 3; gap: .875rem; margin-top: 0; }
+    .historia__orientacao { margin-top: 1rem; }
+
+    .reflexao > section.reflexao__conteudo { max-width: 76rem; }
+    .reflexao__titulo { margin-top: 0; }
+    .reflexao__cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+    .reflexao__card { padding: 1.75rem; }
+    .reflexao__acoes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+
+    .conclusao > section.conclusao__conteudo { max-width: 60rem; }
+    .conclusao__titulo { max-width: 22ch; margin-top: 0; }
+    .conclusao__card { padding: 2rem; }
+    .conclusao__acoes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+
+    .jogo__aviso { width: min(100% - 5rem, 76rem); }
+}
+
+@media (min-width: 90rem) {
+    .cabecalho-logo { padding-inline: 3rem; }
+    .boas-vindas__conteudo,
+    .identificação__conteudo,
+    .inicio__conteudo,
+    .como-funciona__conteudo,
+    .creditos__conteudo,
+    .historia__conteudo,
+    .reflexao__conteudo,
+    .conclusao__conteudo { padding-inline: 3rem; }
+}
+
+@media (min-width: 64rem) and (max-height: 42rem) {
+    .boas-vindas__conteudo,
+    .identificação > section.identificação__conteudo,
+    .inicio > section.inicio__conteudo,
+    .como-funciona > section.como-funciona__conteudo,
+    .creditos > section.creditos__conteudo,
+    .historia > section.historia__conteudo,
+    .reflexao > section.reflexao__conteudo,
+    .conclusao > section.conclusao__conteudo { padding-block: 1rem; }
+}
+
+@media (min-width: 48rem) {
+    .abertura__conteudo { width: min(100%, 30rem); }
+    .abertura__logo { width: clamp(15rem, 23vw, 19rem); }
+    .abertura__titulo { margin-block: 1rem 1.5rem; font-size: clamp(2.25rem, 4vw, 3rem); }
+    .abertura__botao { width: min(100%, 24rem); }
+    .intro__marca { width: min(72vw, calc(100dvh - 7rem), 56rem); }
+}
